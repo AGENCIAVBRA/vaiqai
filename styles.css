@@ -504,3 +504,15 @@ html[lang="en"] .hero h1{font-size:clamp(40px,5.6vw,84px)}
 }
 .case-hero .back{display:inline-block;padding:12px 0;margin:-12px 0}
 @media (max-width:640px){ .foot .kb{display:none} }
+
+/* Celular: última linha sozinha (Realismo) vira card horizontal, com o texto ao lado da imagem */
+@media (max-width:640px){
+  .lines .line:last-child:nth-child(odd){grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:12px}
+  .lines .line:last-child:nth-child(odd) .ph{grid-column:1;grid-row:1 / -1}
+  .lines .line:last-child:nth-child(odd) > :not(.ph){grid-column:2}
+  .lines .line:last-child:nth-child(odd) .n{grid-row:2;margin-top:0}
+  .lines .line:last-child:nth-child(odd) h3{grid-row:3}
+  .lines .line:last-child:nth-child(odd) .more-note{grid-row:4}
+  .lines .line:last-child:nth-child(odd) p{grid-row:5}
+  .team-ph{margin-left:auto;margin-right:auto}
+}
